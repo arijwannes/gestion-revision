@@ -1,0 +1,262 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f6f9;
+  color: #333;
+}
+
+.app-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* En-tête (Style du prof) */
+#entete {
+  background-color: #1e293b;
+  color: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#entete .logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+#entete nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+}
+
+#entete nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+
+#entete nav ul li a:hover {
+  background-color: #334155;
+}
+
+/* Contenu principal */
+.contenu-principal {
+  flex: 1;
+  width: 85%;
+  max-width: 1100px;
+  margin: 30px auto;
+}
+
+h1 {
+  text-align: center;
+  color: #1e293b;
+  margin-bottom: 30px;
+}
+
+/* Page Accueil */
+.grille-accueil {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.bloc-info, .bloc-compteur {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.bloc-info h3 {
+  text-align: center;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.bloc-compteur {
+  text-align: center;
+}
+
+.valeur-compteur {
+  font-size: 22px;
+  font-weight: bold;
+  color: #007bff;
+}
+
+.groupe-boutons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+}
+
+.btn-reset {
+  background-color: #6c757d;
+}
+
+/* Page Matières & Filtres (Atelier 03) */
+.barre-filtres {
+  background: white;
+  padding: 15px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.input-recherche {
+  padding: 8px 12px;
+  width: 280px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.filtre-slider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.compteur-resultats {
+  margin-bottom: 15px;
+}
+
+/* Cartes Matières & Rendu conditionnel */
+.grille-cartes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.carte {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  border-left: 6px solid #ccc;
+}
+
+/* Couleurs selon avancement (Atelier 03) */
+.carte-rouge {
+  border-left-color: #dc3545;
+  background-color: #fff5f5;
+}
+
+.carte-vert-clair {
+  border-left-color: #8bc34a;
+  background-color: #f9fbe7;
+}
+
+.carte-vert-fonce {
+  border-left-color: #198754;
+  background-color: #f0fdf4;
+}
+
+.carte h3 {
+  margin-top: 0;
+  margin-bottom: 5px;
+}
+
+.id-texte {
+  color: #666;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.details-notes {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+  font-size: 14px;
+}
+
+.details-notes div {
+  display: flex;
+  flex-direction: column;
+}
+
+.statut-texte {
+  margin-top: 12px;
+  margin-bottom: 0;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+/* Page Contact */
+.formulaire-contact {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.formulaire-contact label {
+  font-weight: bold;
+  margin-bottom: 5px;
+  margin-top: 15px;
+}
+
+.formulaire-contact input,
+.formulaire-contact textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: Arial, sans-serif;
+}
+
+.btn-envoyer {
+  margin-top: 20px;
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  width: fit-content;
+  font-size: 15px;
+}
+
+.btn-envoyer:hover {
+  background-color: #1976d2;
+}
+
+/* Pied de page */
+#piedPage {
+  text-align: center;
+  padding: 12px;
+  background-color: #333;
+  color: white;
+  margin-top: 40px;
+}
